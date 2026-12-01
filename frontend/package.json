@@ -21,7 +21,7 @@
     "isbot": "^5.2.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "react-router": "^8.4.0",
+    "react-router": "^8.5.1",
     "remix-auth": "^4.2.0",
     "remix-auth-auth0": "^2.2.0"
   },
