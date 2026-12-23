@@ -1,3 +1,39 @@
+# v1.21.32 (2026-12-17)
+
+* **Bug Fix**: Fix a panic in `Marshal` when encoding a slice or array whose element type is a named byte type, such as `type myByte byte`.
+* **Bug Fix**: Fix a panic when unmarshaling a binary attribute into a fixed-size byte array whose length differs from the value's. The bytes that fit are now copied and the rest of the array is zeroed.
+* **Dependency Update**: Bump minimum Go version to 1.25.
+* **Dependency Update**: Update to smithy-go v1.31.2.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+# v1.21.31 (2026-12-15)
+
+* **Dependency Update**: Update to smithy-go v1.31.0.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+# v1.21.30 (2026-12-14)
+
+* **Dependency Update**: Update to smithy-go v1.30.0.
+* **Dependency Update**: Update to smithy-go v1.30.1.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+# v1.21.29 (2026-12-10)
+
+* **Dependency Update**: Updated to the latest SDK module versions
+
+# v1.21.28 (2026-12-09)
+
+* **Dependency Update**: Updated to the latest SDK module versions
+
+# v1.21.27 (2026-12-08)
+
+* **Dependency Update**: Update to smithy-go v1.29.0.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+# v1.21.26 (2026-12-01)
+
+* **Dependency Update**: Updated to the latest SDK module versions
+
 # v1.21.25 (2026-11-27)
 
 * **Dependency Update**: Update smithy-go to v1.28.11
